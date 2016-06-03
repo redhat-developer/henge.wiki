@@ -3,17 +3,20 @@
 
 
 == Conversion of Docker Compose service
-=== When contains `image`
+
+=== When contains `build` (building new image)
+* OpenShift
+** `ImageStream`, `BuildConfig` and `DeploymentConfig`
+* Kubernetes
+** currently not supported
+
+=== When contains `image` (reference to existing image)
 
 * OpenShift
 ** `ImageStream` and `DeploymentConfig`
 * Kubernetes
 ** `ReplicationController`
 
-=== When contains `build`
-* OpenShift
-** `ImageStream`, `BuildConfig` and `DeploymentConfig`
-* Kubernetes
-** currently not supported
+
 
 
