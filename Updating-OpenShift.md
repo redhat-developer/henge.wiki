@@ -43,7 +43,7 @@ If you don't want to update to master you can checkout any other tag or commit.
 
 ## Restore package versions for OpenShift Origin to your $GOPATH
 ```
-cd $GOPATH/src/openshift/origin
+cd $GOPATH/src/github.com/openshift/origin
 godep restore
 ```
 ### Errors you might get during godep restore
