@@ -12,7 +12,7 @@ go get -d github.com/redhat-developer/henge
 ```
 Or checkout your fork to  `$GOPATH/src/github.com/redhat-developer/henge`:
 ```
-mkdir -o $GOPATH/src/github.com/redhat-developer/
+mkdir -p $GOPATH/src/github.com/redhat-developer/
 cd $GOPATH/src/github.com/redhat-developer/
 git clone git@github.com:<yourname>/henge
 ```
