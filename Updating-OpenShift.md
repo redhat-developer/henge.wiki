@@ -57,7 +57,7 @@ This has been fixed in upstream Kubernetes, but not yet in OpenShift's Kubernete
 
 To fix it do this:
 ```
-mkdir -o $GOPATH/src/speter.net/go/exp/math/dec/
+mkdir -p $GOPATH/src/speter.net/go/exp/math/dec/
 cd $GOPATH/src/speter.net/go/exp/math/dec/
 git clone https://github.com/go-inf/inf
 ```
