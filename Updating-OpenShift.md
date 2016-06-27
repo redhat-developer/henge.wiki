@@ -15,6 +15,9 @@ Or checkout your fork to  `$GOPATH/src/github.com/redhat-developer/henge`:
 mkdir -p $GOPATH/src/github.com/redhat-developer/
 cd $GOPATH/src/github.com/redhat-developer/
 git clone git@github.com:<yourname>/henge
+cd henge
+git remote add upstream https://github.com/redhat-developer/henge
+git pull --ff upstream master
 ```
 
 ## Get Kubernetes sources
