@@ -1,4 +1,4 @@
-# Update OpenShift Origin dependency
+# Update or Add Dependency
 
 inspirations for this document:
  - https://github.com/openshift/origin/blob/master/HACKING.md#updating-kubernetes-from-upstream
@@ -36,19 +36,6 @@ cd $GOPATH/src/github.com/redhat-developer/henge
 godep restore
 ```
 
-## Update OpenShift Origin
-```
-cd $GOPATH/src/github.com/openshift/origin
-git checkout master
-```
-If you don't want to update to master you can checkout any other tag or commit.
-
-
-## Restore package versions for OpenShift Origin to your $GOPATH
-```
-cd $GOPATH/src/github.com/openshift/origin
-godep restore
-```
 ### Errors you might get during godep restore
 ```
 fatal: repository 'https://code.google.com/p/go-decimal-inf.exp/' not found
@@ -65,8 +52,18 @@ cd $GOPATH/src/speter.net/go/exp/math/dec/
 git clone https://github.com/go-inf/inf
 ```
 
-## Save update Henge dependencies
+
+## Update or Add dependency
+### Add Dependency
 ```
-cd $GOPATH/src/github.com/redhat-developer/henge
+go get foo/bar
 godep save
 ```
+
+### Update Dependency
+```
+go get -u foo/bar
+godep update foo/bar
+```
+
+
